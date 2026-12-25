@@ -4,6 +4,8 @@
 
 A training log. Like a glass of ice water: plain, quiet, just what is needed.
 
+网站 / Website: [中文](https://zrinwho.github.io/rep-app/) · [English](https://zrinwho.github.io/rep-app/en/)
+
 ---
 
 ## 中文

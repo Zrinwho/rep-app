@@ -1,0 +1,28 @@
+<!DOCTYPE html>
+<html lang="zh-CN">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>1RM 计算器：不冲极限，估算最大重量 | REP</title>
+<meta name="description" content="输入重量和次数，用 Epley 公式估算 1RM：重量 ×（1 + 次数 ÷ 30）。附 1–12 次对应的 1RM 百分比表。">
+<link rel="canonical" href="https://zrinwho.github.io/rep-app/one-rep-max-calculator.html">
+<link rel="alternate" hreflang="zh-CN" href="https://zrinwho.github.io/rep-app/one-rep-max-calculator.html">
+<link rel="alternate" hreflang="en" href="https://zrinwho.github.io/rep-app/en/one-rep-max-calculator.html">
+<link rel="alternate" hreflang="x-default" href="https://zrinwho.github.io/rep-app/en/one-rep-max-calculator.html">
+<meta property="og:type" content="website"><meta property="og:title" content="1RM 计算器：不冲极限，估算最大重量 | REP"><meta property="og:description" content="输入重量和次数，用 Epley 公式估算 1RM：重量 ×（1 + 次数 ÷ 30）。附 1–12 次对应的 1RM 百分比表。"><meta property="og:url" content="https://zrinwho.github.io/rep-app/one-rep-max-calculator.html"><meta property="og:image" content="https://zrinwho.github.io/rep-app/assets/og-zh.png">
+<meta name="twitter:card" content="summary_large_image">
+<meta name="theme-color" content="#163a90">
+<link rel="icon" href="assets/icon.png">
+<link rel="stylesheet" href="assets/style.css">
+<script type="application/ld+json">{"@context":"https://schema.org","@graph":[{"@type":"Article","headline":"1RM 计算器：不冲极限，估算最大重量","description":"输入重量和次数，用 Epley 公式估算 1RM：重量 ×（1 + 次数 ÷ 30）。附 1–12 次对应的 1RM 百分比表。","inLanguage":"zh-CN","datePublished":"2026-12-25","dateModified":"2026-12-25","mainEntityOfPage":"https://zrinwho.github.io/rep-app/one-rep-max-calculator.html","image":"https://zrinwho.github.io/rep-app/assets/og-zh.png","author":{"@type":"Person","name":"Zrin","url":"https://github.com/Zrinwho"},"about":{"@id":"https://zrinwho.github.io/rep-app/#app"}}]}</script>
+</head>
+<body>
+<header class="head"><div class="in"><div class="top"><a class="brand" href="index.html">REP</a><nav><a href="index.html#faq">常见问题</a><a href="https://github.com/Zrinwho/rep-app">GitHub</a><a href="en/one-rep-max-calculator.html" hreflang="en" lang="en">English</a></nav></div><h1>1RM 计算器：不冲极限，估算最大重量</h1><p>输入重量和次数，用 Epley 公式估算 1RM：重量 ×（1 + 次数 ÷ 30）。附 1–12 次对应的 1RM 百分比表。</p></div></header>
+<main><section class="band"><article><div class="calc"><label>重量（kg）<input id="w" type="number" inputmode="decimal" min="1" step="0.5" value="60"></label><label>次数<input id="r" type="number" inputmode="numeric" min="1" max="30" step="1" value="8"></label><output for="w r">预估 1RM<span class="num" id="o">76.0 kg</span></output></div>
+<h2>怎么算的</h2><p>1RM 是你能完整做一次的最大重量。REP 用 Epley 公式估算：<b>1RM = 重量 ×（1 + 次数 ÷ 30）</b>。例如 60 kg 做 8 次：60 ×（1 + 8 ÷ 30）= 76 kg。只做 1 次时，1RM 就是这个重量。</p>
+<h2>次数和百分比对照</h2><p>按同一公式反推，大约能做到的重量：</p><div class="scroll"><table><thead><tr><th scope="col">次数</th><th scope="col">占 1RM</th><th scope="col">1RM 为 100 kg 时</th></tr></thead><tbody><tr><td class="n">1</td><td class="n">100%</td><td class="n">100.0 kg</td></tr><tr><td class="n">2</td><td class="n">94%</td><td class="n">93.8 kg</td></tr><tr><td class="n">3</td><td class="n">91%</td><td class="n">90.9 kg</td></tr><tr><td class="n">4</td><td class="n">88%</td><td class="n">88.2 kg</td></tr><tr><td class="n">5</td><td class="n">86%</td><td class="n">85.7 kg</td></tr><tr><td class="n">6</td><td class="n">83%</td><td class="n">83.3 kg</td></tr><tr><td class="n">8</td><td class="n">79%</td><td class="n">78.9 kg</td></tr><tr><td class="n">10</td><td class="n">75%</td><td class="n">75.0 kg</td></tr><tr><td class="n">12</td><td class="n">71%</td><td class="n">71.4 kg</td></tr></tbody></table></div>
+<h2>用的时候注意</h2><ul><li>3–8 次、接近力竭的一组估得比较可靠。次数越多，误差越大。</li><li>还能再做好几次就停下的一组，会低估你的 1RM。</li><li>不同动作、不同人都有差别。看同一个动作几周的变化，比看某一次的数字更有用。</li><li>不要拿估算值直接去冲极限，特别是没有人保护的时候。</li></ul></article></section><section class="band sand"><div class="in"><h2>让 REP 替你算</h2><p>这些规则都已经写进 REP。你只管记下每组的重量和次数。</p><p><a href="index.html">了解 REP</a> · <a href="https://github.com/Zrinwho/rep-app/releases/latest">下载安卓版</a></p><h3 style="margin-top:44px">继续看</h3><div class="guides"><a href="when-to-add-weight.html"><b>力量训练什么时候该加重？</b><span>一条能在健身房直接用的规则，附卧推例子。</span></a><a href="weekly-sets-per-muscle.html"><b>每块肌肉一周练几组？怎么数？</b><span>怎么数组数，附各肌群的参考范围。</span></a></div></div></section></main>
+<footer class="band"><div class="in"><p><b>REP 训练记录</b></p><p>由 Zrin 独立开发 · <a href="mailto:laww627@outlook.com">laww627@outlook.com</a> · <a href="https://github.com/Zrinwho/rep-app">GitHub</a><br>训练、身体和饮食数值都是估算参考，不是医疗建议。截图中的数据为演示数据。</p></div></footer>
+<script>{const $=i=>document.getElementById(i);const run=()=>{const w=+$('w').value,r=Math.round(+$('r').value);$('o').textContent=w>0&&r>0?(r==1?w:w*(1+r/30)).toFixed(1)+' kg':'–'};$('w').addEventListener('input',run);$('r').addEventListener('input',run);run()}</script>
+</body>
+</html>
