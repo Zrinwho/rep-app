@@ -1,0 +1,115 @@
+# REP 训练记录
+
+> REP 是一款免费的安卓力量训练记录 App：按计划列出今天的动作，提醒什么时候加重，组间自动倒计时，并统计每块肌肉一周的组数。不用账号，没有广告，记录只存在手机里。
+
+REP 2.8 · 安卓 5.1 及以上 · 约 18 MB · 从 GitHub 下载
+下载: https://github.com/Zrinwho/rep-app/releases/latest
+开发者: Zrin (laww627@outlook.com)
+
+## 它怎么替你判断
+
+规则都是固定的，写在这里，你可以自己核对。以 REP 2.8 为准。
+
+- 什么时候加重: 上次每一组都做到目标次数的上限，这次就加一档。没做满，重量不变。
+- 什么时候降重: 连续两次在同一重量有组没到次数下限，建议降约 10%，再重新往上加。
+- 休息多久: 6 次以内的大重量复合动作 150 秒，其他复合动作 90 秒，孤立动作 60 秒。每个动作都可以自己改。
+- 热身怎么做: 复合动作按正式重量的约 50% 做 5 次、70% 做 3 次、85% 做 1 次。重量太轻时会省略。
+- 一周算几组: 直接练到算 1 组，辅助练到算半组。
+- 什么时候减载: 至少 3 个动作最近三次都没有进步，就建议减载一周：重量不变，组数减半。
+
+## 常见问题
+
+### REP 是免费的吗？
+目前免费，没有广告，也没有内购。
+
+### REP 需要账号或联网吗？
+不需要账号，记录训练也不用联网。GitHub 上的版本有两处会用到网络：检查更新时访问 GitHub；识别图片文字用的是 Google ML Kit，图片在手机上识别、不会上传，但这个组件联网时可能向 Google 发送诊断信息。
+
+### 我的训练数据存在哪里？
+只存在你的手机里，没有 REP 的服务器。卸载会删掉数据，换手机或卸载前，请先在“设置”里导出备份，再到新手机上导入。
+
+### 有 iPhone 版吗？
+目前没有，只有安卓版，需要安卓 5.1 或以上。
+
+### 怎么把现有的训练计划放进去？
+可以粘贴文字，也可以导入 Excel、CSV、照片或截图。中文、英文和德文的计划都能识别，识别后你检查一遍再使用。
+
+### 没有训练计划能用吗？
+能。选“自由训练”就可以边练边加动作，也可以先用自带的推、拉、腿示例计划。动作库有 180 多个动作。
+
+### 锁屏后还会提醒休息结束吗？
+会，到点会振动并提醒。部分手机会限制后台，需要按 REP 里的提示允许后台运行，否则提醒可能会晚。
+
+### 能读取手环数据吗？
+不能直接连手环。可以导入小米运动健康、Keep 等 App 的运动截图，识别时长、心率和消耗，核对后保存。
+
+### 在哪里下载？打不开怎么办？
+安装包在 GitHub 的发布页，下载 REP-2.8.apk 后在手机上打开即可。国内访问 GitHub 有时较慢，可以换个网络再试。
+
+### REP 是谁做的？
+REP 由 Zrin 独立开发，Zrin 自己训练时也用它。第一个公开版本发布于 2026 年 10 月 25 日。
+
+## 讲清楚几件事
+
+- [力量训练什么时候该加重？](https://zrinwho.github.io/rep-app/when-to-add-weight.html): 每一组都做到次数上限，就加一档；没做满就保持；连续两次掉到下限以下，降约 10%。附卧推例子。
+- [每块肌肉一周练几组？怎么数？](https://zrinwho.github.io/rep-app/weekly-sets-per-muscle.html): 直接练到算 1 组，辅助练到算半组。附 REP 使用的各肌群每周参考组数：胸、上背、股四头肌 10–20 组，手臂 6–16 组。
+- [1RM 计算器：不冲极限，估算最大重量](https://zrinwho.github.io/rep-app/one-rep-max-calculator.html): 输入重量和次数，用 Epley 公式估算 1RM：重量 ×（1 + 次数 ÷ 30）。附 1–12 次对应的 1RM 百分比表。
+
+---
+
+# REP: Quiet Workout Log
+
+> REP is a free Android strength training log. It lists the day’s lifts from your plan, says when to add weight, times your rest and counts weekly sets per muscle. No account, no ads, and your log stays on your phone.
+
+REP 2.8 · Android 5.1 or later · about 18 MB · from GitHub
+Download: https://github.com/Zrinwho/rep-app/releases/latest
+Developer: Zrin (laww627@outlook.com)
+
+## How REP decides
+
+The rules are fixed, and you can check them here. They describe REP 2.8.
+
+- When to add weight: Every set reached the top of its rep range last time: go up one step. Otherwise the weight stays.
+- When to go lighter: Sets fell short of the bottom of the range at the same weight twice in a row: drop about 10% and build up again.
+- How long to rest: 150 seconds for heavy compound lifts of up to 6 reps, 90 for other compound lifts, 60 for isolation work. You can set your own for any exercise.
+- How to warm up: For compound lifts: about 50% of the working weight for 5 reps, 70% for 3 and 85% for 1. Skipped when the weight is light.
+- What counts as a set: Direct work counts as one set, assisting work as half.
+- When to take an easy week: At least three lifts with no progress in their last three sessions: keep the weights and halve the sets for a week.
+
+## Questions
+
+### Is REP free?
+Yes, at the moment. There are no ads and no in-app purchases.
+
+### Does REP need an account or the internet?
+No account, and logging works offline. The GitHub version uses the network in two places: it contacts GitHub to check for updates, and it reads text in pictures with Google ML Kit. Pictures are read on the phone and are not uploaded, but that component may send diagnostics to Google when online.
+
+### Where is my training data?
+Only on your phone. REP has no server. Uninstalling deletes the data, so export a backup in Settings first and import it on the new phone.
+
+### Is there an iPhone version?
+Not at the moment. REP runs on Android 5.1 or later.
+
+### How do I bring in my plan?
+Paste it as text, or import Excel, CSV, a photo or a screenshot. Plans in English, Chinese and German are recognized, and you check the result before using it.
+
+### Can I use REP without a plan?
+Yes. Choose free training and add exercises as you go, or start with the built-in push, pull, legs example. The library has more than 180 exercises.
+
+### Does the rest timer work with the screen locked?
+Yes, the phone vibrates and alerts you. Some phones restrict background apps, so follow the hint in REP to allow it, or the alert may come late.
+
+### Does REP read fitness bands?
+Not directly. It can read duration, heart rate and calories from a workout screenshot taken in apps such as Mi Fitness or Keep, and you check them before saving.
+
+### Where do I download it?
+From the GitHub releases page. Get REP-2.8.apk and open it on your phone.
+
+### Who makes REP?
+REP is developed independently by Zrin, who also trains with it. The first public version came out on 25 October 2026.
+
+## Three things worth knowing
+
+- [When should you add weight?](https://zrinwho.github.io/rep-app/en/when-to-add-weight.html): Add one step when every set reaches the top of its rep range. Otherwise hold. Drop about 10% after two short sessions in a row. With a bench press example.
+- [How many sets per muscle per week?](https://zrinwho.github.io/rep-app/en/weekly-sets-per-muscle.html): Count direct work as one set and assisting work as half. Reference ranges used by REP: chest, upper back and quads 10–20 sets, arms 6–16.
+- [One-rep max calculator](https://zrinwho.github.io/rep-app/en/one-rep-max-calculator.html): Estimate your 1RM from a weight and reps with the Epley formula: weight × (1 + reps ÷ 30). Includes a table of 1RM percentages for 1–12 reps.
