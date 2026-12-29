@@ -1,7 +1,7 @@
 // 生成 REP 网站：node site-src/build.js [网址前缀]。内容改这里，不要直接改 docs/ 里的 HTML。
 const fs=require('fs'),path=require('path');
 const BASE=(process.argv[2]||'https://zrinwho.github.io/rep-app/').replace(/\/?$/,'/');
-const VER='2.8',VDATE='2026-12-24',FIRST='2026-10-25',MOD='2026-12-25',KEY='4b7e19c2d05f48a6b3e1c97a60d2f815';
+const VER='2.9',VDATE='2026-12-29',FIRST='2026-10-25',PUB='2026-12-25',MOD='2026-12-29',KEY='4b7e19c2d05f48a6b3e1c97a60d2f815';
 const REPO='https://github.com/Zrinwho/rep-app',DL=REPO+'/releases/latest',MAIL='laww627@outlook.com';
 const esc=s=>s.replace(/&/g,'&amp;').replace(/"/g,'&quot;').replace(/</g,'&lt;');
 const strip=s=>s.replace(/<[^>]+>/g,'');
@@ -41,11 +41,11 @@ title:'REP 训练记录：免费、无广告的安卓力量训练记录 App',
 desc:'REP 是一款免费的安卓力量训练记录 App：按计划列出今天的动作，提醒什么时候加重，组间自动倒计时，并统计每块肌肉一周的组数。不用账号，没有广告，记录只存在手机里。',
 h1:'REP 训练记录',lead:'今天练什么，要不要加重，休息够了没有。',
 intro:'REP 是一款免费的安卓力量训练记录 App。不用账号，没有广告，训练记录只存在你的手机里。',
-btn:'下载安卓版',meta:`REP ${VER} · 安卓 5.1 及以上 · 约 18 MB · 从 GitHub 下载`,
+btn:'下载安卓版',meta:`REP ${VER} · 安卓 5.1 及以上 · 约 20 MB · 从 GitHub 下载`,
 h2a:'练的时候，只看这几样',
 feats:[['today','今天练什么','按你的计划和今天星期几，列出动作、组数和建议重量。没有计划，就边练边记。'],['map','这周练够没有','肌群图显示近 7 天每块肌肉练了几组，练多了会提醒。'],['lift','有没有进步','每个动作一条预估 1RM 曲线，练完有总结，每月有回顾。']],
 h2b:'它怎么替你判断',rulesIntro:`规则都是固定的，写在这里，你可以自己核对。以 REP ${VER} 为准。`,
-rules:[['什么时候加重','上次每一组都做到目标次数的上限，这次就加一档。没做满，重量不变。'],['什么时候降重','连续两次在同一重量有组没到次数下限，建议降约 10%，再重新往上加。'],['休息多久','6 次以内的大重量复合动作 150 秒，其他复合动作 90 秒，孤立动作 60 秒。每个动作都可以自己改。'],['热身怎么做','复合动作按正式重量的约 50% 做 5 次、70% 做 3 次、85% 做 1 次。重量太轻时会省略。'],['一周算几组','直接练到算 1 组，辅助练到算半组。'],['什么时候减载','至少 3 个动作最近三次都没有进步，就建议减载一周：重量不变，组数减半。']],
+rules:[['什么时候加重','上次每一组都做到目标次数的上限，这次就加一档。没做满，重量不变。孤立动作重量小，如果一档超过当前重量的 10%，要连续两次做满，或最后一组多做 2 次，才加。'],['什么时候降重','连续两次在同一重量有组没到次数下限，复合动作建议降约 10%，孤立动作退一档，再重新往上加。'],['休息多久','6 次以内的大重量复合动作 150 秒，其他复合动作 90 秒，孤立动作 60 秒。每个动作都可以自己改。'],['热身怎么做','复合动作按正式重量的约 50% 做 5 次、70% 做 3 次、85% 做 1 次。重量太轻时会省略。'],['一周算几组','直接练到算 1 组，辅助练到算半组。'],['什么时候减载','至少 3 个动作最近三次都没有进步，就建议减载一周：重量不变，组数减半。']],
 h2c:'适合谁，不适合谁',
 yes:['适合你，如果你','练力量，想知道每次该用多重',['按计划练，或者跟着教练边练边记','已经有写好的计划：文字、Excel、CSV 或截图都能导入','不想注册账号，也不想看动态和排行']],
 no:['先别装，如果你',null,['用 iPhone：目前只有安卓版','想看动作教学视频','主要记录跑步、骑车','想在多台设备之间自动同步']],
@@ -68,11 +68,11 @@ title:'REP: Quiet Workout Log, a free strength training app for Android',
 desc:'REP is a free Android strength training log. It lists the day’s lifts from your plan, says when to add weight, times your rest and counts weekly sets per muscle. No account, no ads, and your log stays on your phone.',
 h1:'REP, a quiet workout log',lead:'What to lift today, whether to add weight, and how long to rest.',
 intro:'REP is a free strength training log for Android. No account, no ads, and your training log stays on your phone.',
-btn:'Download for Android',meta:`REP ${VER} · Android 5.1 or later · about 18 MB · from GitHub`,
+btn:'Download for Android',meta:`REP ${VER} · Android 5.1 or later · about 20 MB · from GitHub`,
 h2a:'All you need between sets',
 feats:[['today','Today’s lifts','Exercises, sets and a suggested weight, taken from your plan and the day of the week. No plan? Log as you go.'],['map','Enough this week?','A muscle map shows sets per muscle over the last seven days, and tells you when it is too much.'],['lift','Getting stronger?','An estimated 1RM curve for every lift, a summary after each workout and a review each month.']],
 h2b:'How REP decides',rulesIntro:`The rules are fixed, and you can check them here. They describe REP ${VER}.`,
-rules:[['When to add weight','Every set reached the top of its rep range last time: go up one step. Otherwise the weight stays.'],['When to go lighter','Sets fell short of the bottom of the range at the same weight twice in a row: drop about 10% and build up again.'],['How long to rest','150 seconds for heavy compound lifts of up to 6 reps, 90 for other compound lifts, 60 for isolation work. You can set your own for any exercise.'],['How to warm up','For compound lifts: about 50% of the working weight for 5 reps, 70% for 3 and 85% for 1. Skipped when the weight is light.'],['What counts as a set','Direct work counts as one set, assisting work as half.'],['When to take an easy week','At least three lifts with no progress in their last three sessions: keep the weights and halve the sets for a week.']],
+rules:[['When to add weight','Every set reached the top of its rep range last time: go up one step. Otherwise the weight stays. On light isolation lifts, where one step is more than 10% of the weight, do it twice in a row, or get 2 extra reps on the last set, before adding.'],['When to go lighter','Sets fell short of the bottom of the range at the same weight twice in a row: drop about 10% on compound lifts, or one step on isolation lifts, and build up again.'],['How long to rest','150 seconds for heavy compound lifts of up to 6 reps, 90 for other compound lifts, 60 for isolation work. You can set your own for any exercise.'],['How to warm up','For compound lifts: about 50% of the working weight for 5 reps, 70% for 3 and 85% for 1. Skipped when the weight is light.'],['What counts as a set','Direct work counts as one set, assisting work as half.'],['When to take an easy week','At least three lifts with no progress in their last three sessions: keep the weights and halve the sets for a week.']],
 h2c:'Who it is for',
 yes:['A good fit if you',null,['lift weights and want to know what to load next','follow a plan, or log as you go with a coach','already have a plan as text, Excel, CSV or a screenshot','want no account, no feed and no ranking']],
 no:['Not for you if you',null,['use an iPhone: REP is Android only for now','want exercise videos','mainly track running or cycling','need automatic sync between devices']],
@@ -98,17 +98,19 @@ const pct=[1,2,3,4,5,6,8,10,12].map(r=>[r,r==1?100:100/(1+r/30)]);
 const calcScript=l=>`
 <script>{const $=i=>document.getElementById(i);const run=()=>{const w=+$('w').value,r=Math.round(+$('r').value);$('o').textContent=w>0&&r>0?(r==1?w:w*(1+r/30)).toFixed(1)+' kg':'–'};$('w').addEventListener('input',run);$('r').addEventListener('input',run);run()}</script>`;
 const G={
-'when-to-add-weight.html':{zh:{t:'力量训练什么时候该加重？',d:'每一组都做到次数上限，就加一档；没做满就保持；连续两次掉到下限以下，降约 10%。附卧推例子。',c:'一条能在健身房直接用的规则，附卧推例子。',
+'when-to-add-weight.html':{zh:{t:'力量训练什么时候该加重？',d:'每一组都做到次数上限，就加一档；没做满就保持；连续两次掉到下限以下，就降一点。附卧推例子。',c:'一条能在健身房直接用的规则，附卧推例子。',
 b:`<h2>简单说</h2><p>给每个动作定一个次数范围，比如 4 组、每组 6–8 次。<b>每一组都做到 8 次，下次就加重；有一组没到，就保持重量。</b>这种做法常叫“双重渐进”：先加次数，再加重量。</p>
 <h2>卧推的例子</h2><p>计划是 4 组 × 6–8 次，每次加 2.5 kg。以下数字是举例。</p>${table(['训练','重量','每组次数','下次'],[['第 1 次','60 kg','8、7、7、6','保持 60 kg'],['第 2 次','60 kg','8、8、8、7','保持 60 kg'],['第 3 次','60 kg','8、8、8、8','加到 62.5 kg'],['第 4 次','62.5 kg','7、6、6、6','保持 62.5 kg']])}<p>加重以后次数掉回 6 次左右是正常的，再慢慢做回 8 次。</p>
 <h2>一次加多少</h2><p>REP ${VER} 的默认值是：杠铃深蹲、硬拉等下肢复合动作 5 kg，其他杠铃、器械和绳索动作 2.5 kg，哑铃每只 2 kg。每个动作都可以改。健身房的最小片更大时，按实际能加的来。</p>
-<h2>什么时候先别加</h2><ul><li><b>做满了，但已经到极限。</b>再用同样的重量做一次，做稳了再加。</li><li><b>动作变形了。</b>靠借力凑够的次数不算做满。</li><li><b>连续两次有组没到下限。</b>降约 10%，再重新往上加。</li><li><b>好几个动作同时停滞。</b>这更可能是累了。先用一周把组数减半，重量不变。</li></ul>
+<h2>小重量动作要更慢</h2><p>侧平举、弯举这类孤立动作，一档往往跳得很多。每只 8 kg 加到 10 kg，就是多了 25%。所以当一档超过当前重量的 10% 时，REP 会让你<b>再做满一次</b>，或者<b>最后一组比上限多做 2 次</b>，然后才加。加完次数会掉，从下限重新往上做就行。</p>
+<h2>什么时候先别加</h2><ul><li><b>做满了，但已经到极限。</b>再用同样的重量做一次，做稳了再加。</li><li><b>动作变形了。</b>靠借力凑够的次数不算做满。</li><li><b>连续两次有组没到下限。</b>复合动作降约 10%，孤立动作退一档，再重新往上加。</li><li><b>好几个动作同时停滞。</b>这更可能是累了。先用一周把组数减半，重量不变。</li></ul>
 <p>如果某个动作带来疼痛，先停下来，必要时看医生，不要靠降重硬练。</p>`},
-en:{t:'When should you add weight?',d:'Add one step when every set reaches the top of its rep range. Otherwise hold. Drop about 10% after two short sessions in a row. With a bench press example.',c:'One rule you can use in the gym, with a bench press example.',
+en:{t:'When should you add weight?',d:'Add one step when every set reaches the top of its rep range. Otherwise hold. Go lighter after two short sessions in a row. With a bench press example.',c:'One rule you can use in the gym, with a bench press example.',
 b:`<h2>The short answer</h2><p>Give each lift a rep range, such as 4 sets of 6–8. <b>When every set reaches 8, add weight next time. If one set falls short, keep the weight.</b> This is often called double progression: reps go up first, then the weight.</p>
 <h2>A bench press example</h2><p>The plan is 4 sets of 6–8 reps with steps of 2.5 kg. The numbers are made up.</p>${table(['Session','Weight','Reps per set','Next time'],[['1','60 kg','8, 7, 7, 6','Stay at 60 kg'],['2','60 kg','8, 8, 8, 7','Stay at 60 kg'],['3','60 kg','8, 8, 8, 8','Go to 62.5 kg'],['4','62.5 kg','7, 6, 6, 6','Stay at 62.5 kg']])}<p>Falling back to about 6 reps after a step up is normal. Build back to 8 from there.</p>
 <h2>How big a step</h2><p>REP ${VER} starts with 5 kg for lower-body barbell compounds such as squats and deadlifts, 2.5 kg for other barbell, machine and cable work, and 2 kg per dumbbell. You can change it for every exercise. If your gym’s smallest plates are bigger, use what it has.</p>
-<h2>When to wait</h2><ul><li><b>You got all the reps, but at your limit.</b> Repeat the weight once and add when it is steady.</li><li><b>Your form broke down.</b> Reps you had to cheat do not count.</li><li><b>Sets fell below the range twice in a row.</b> Drop about 10% and build up again.</li><li><b>Several lifts stalled together.</b> Fatigue is the likelier cause. Halve your sets for a week and keep the weights.</li></ul>
+<h2>Go slower on light lifts</h2><p>On isolation lifts such as lateral raises and curls, one step is often a big jump. Going from 8 to 10 kg per dumbbell is 25% more. When a step is more than 10% of the weight, REP asks you to <b>complete all sets once more</b>, or to get <b>2 extra reps on the last set</b>, before adding. Your reps will dip after that, so build up again from the bottom of the range.</p>
+<h2>When to wait</h2><ul><li><b>You got all the reps, but at your limit.</b> Repeat the weight once and add when it is steady.</li><li><b>Your form broke down.</b> Reps you had to cheat do not count.</li><li><b>Sets fell below the range twice in a row.</b> Drop about 10% on compound lifts, or one step on isolation lifts, and build up again.</li><li><b>Several lifts stalled together.</b> Fatigue is the likelier cause. Halve your sets for a week and keep the weights.</li></ul>
 <p>If a lift hurts, stop and see a doctor if needed. Do not train through pain with a lighter weight.</p>`}},
 'weekly-sets-per-muscle.html':{zh:{t:'每块肌肉一周练几组？怎么数？',d:'直接练到算 1 组，辅助练到算半组。附 REP 使用的各肌群每周参考组数：胸、上背、股四头肌 10–20 组，手臂 6–16 组。',c:'怎么数组数，附各肌群的参考范围。',
 b:`<h2>简单说</h2><p>胸、上背、大腿前侧这样的大肌群，<b>一周 10–20 组</b>是常见的参考范围；手臂等小肌群少一些。数的时候，<b>直接练到算 1 组，辅助练到算半组</b>，热身组不算。</p>
@@ -142,7 +144,7 @@ body:(top,up)=>`<header class="hero"><div class="in">${top}<div class="stage"><d
 <section class="band sand"><div class="in"><h2>${t.h2g}</h2>${guides(l)}</div></section>
 <section class="band" id="faq"><div class="in"><h2>${t.faqT}</h2><div style="margin-top:20px">${t.faq.map(([q,a],i)=>`<details${i<2?' open':''}><summary>${q}</summary><p>${a}</p></details>`).join('')}</div></div></section></main>`});
 for(const [f,g] of Object.entries(G)){const a=g[l];
-page(l,f,{title:`${a.t} | REP`,desc:a.d,script:a.s?calcScript(l):'',ld:[{'@type':'Article',headline:a.t,description:a.d,inLanguage:l=='zh'?'zh-CN':'en',datePublished:MOD,dateModified:MOD,mainEntityOfPage:url(l,f),image:BASE+`assets/og-${l}.png`,author:{'@type':'Person',name:'Zrin',url:'https://github.com/Zrinwho'},about:{'@id':BASE+'#app'}}],
+page(l,f,{title:`${a.t} | REP`,desc:a.d,script:a.s?calcScript(l):'',ld:[{'@type':'Article',headline:a.t,description:a.d,inLanguage:l=='zh'?'zh-CN':'en',datePublished:PUB,dateModified:MOD,mainEntityOfPage:url(l,f),image:BASE+`assets/og-${l}.png`,author:{'@type':'Person',name:'Zrin',url:'https://github.com/Zrinwho'},about:{'@id':BASE+'#app'}}],
 body:(top)=>`<header class="head"><div class="in">${top}<h1>${a.t}</h1><p>${a.d}</p></div></header>
 <main><section class="band"><article>${a.b}</article></section><section class="band sand"><div class="in"><h2>${t.tryT}</h2><p>${t.tryP}</p><p><a href="index.html">${l=='zh'?'了解 REP':'About REP'}</a> · <a href="${DL}">${t.btn}</a></p><h3 style="margin-top:44px">${t.more}</h3>${guides(l,f)}</div></section></main>`})}}
 
